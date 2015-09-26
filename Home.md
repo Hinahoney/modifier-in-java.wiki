@@ -20,15 +20,12 @@
 ### Synchronized.
           The synchronized and volatile modifiers, which are used for threads.
 # What is constructors in java?
-          Every class has a constructors. If we do not explicitly write a constructor for a class the java compiler builds a default constructor for that class.
-           Each time a new object is created at least one constructor will be invoked. The main rule of constructor is that they should have the same name as the class. A class have more than one constructors.
+Every class has a constructors. If we do not explicitly write a constructor for a class the java compiler builds a default constructor for that class.
+ Each time a new object is created at least one constructor will be invoked. The main rule of constructor is that they should have the same name as the class. A class have more than one constructors.
 ### Example of constructor.
-
-Public class puppy {
+      Public class puppy {
      Public puppy () {
-
-
-     }
+      }
      Public puppy (string, name){
       // This is a constructor has one parameter name
      }
