@@ -12,13 +12,13 @@ The access modifiers in java specifies accessibility (scope) of a data member me
 # Non access modifier.
 Java provides a number of non-access modifiers to achieve many other functionalities.
 ### Static.
-          The STATIC modifier for creating class methods and variables.
+The STATIC modifier for creating class methods and variables.
 ### Final.
 The final modifier for finalizing the implementations of classes, methods, and variables.
 ### Abstract.
-          The abstract modifier for creating abstract classes and methods.
+The abstract modifier for creating abstract classes and methods.
 ### Synchronized.
-          The synchronized and volatile modifiers, which are used for threads.
+The synchronized and volatile modifiers, which are used for threads.
 # What is constructors in java?
 Every class has a constructors. If we do not explicitly write a constructor for a class the java compiler builds a default constructor for that class.
  Each time a new object is created at least one constructor will be invoked. The main rule of constructor is that they should have the same name as the class. A class have more than one constructors.
